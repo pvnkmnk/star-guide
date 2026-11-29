@@ -380,3 +380,16 @@
 
 - [asciimoo/nogon](https://github.com/asciimoo/nogon) — ⭐6,340 (Go) Your own search engine
 - [LiuYuWei/adk-agent-extension](https://github.com/LiuYuWei/adk-agent-extension) — ⭐51 (TypeScript) This is the Google ADK Agent Application - Gemini CLI Extension Project.
+
+## 🆕 New Stars — 2026-11-29 05:33 UTC
+
+- [mozilla-ai/llamafile](https://github.com/mozilla-ai/llamafile) — ⭐26,744 (C++) Distribute and run LLMs with a single file.
+- [rothgar/awesome-tuis](https://github.com/rothgar/awesome-tuis) — ⭐21,165 (-) List of projects that provide terminal user interfaces
+- [run-llama/liteparse](https://github.com/run-llama/liteparse) — ⭐13,495 (Rust) A fast, helpful, and open-source document parser
+- [elie222/rakazo](https://github.com/elie222/rakazo) — ⭐10,141 (TypeScript) Open-source Grok Bot alternative. Choose your own model and sandbox.
+- [aandrew-me/tgpt](https://github.com/aandrew-me/tgpt) — ⭐3,307 (Go) AI in your terminal for free
+- [HKUDS/TokenWise](https://github.com/HKUDS/TokenWise) — ⭐2,295 (TypeScript) TokenWise: Self-Evolving Context with Up to 50% Token Savings
+- [geo-fer/deja](https://github.com/geo-fer/deja) — ⭐944 (Go) Predictive inline suggestions for zsh
+- [dophq/dopbase](https://github.com/dophq/dopbase) — ⭐218 (Rust) DevOps secrets base: lightweight, self-hosted secrets manager in a single file
+- [JurgenR/aioslsk](https://github.com/JurgenR/aioslsk) — ⭐67 (Python) SoulSeek client library using Python asyncio
+- [TauNeutrino/openchamber-omo-slim-preset-selector](https://github.com/TauNeutrino/openchamber-omo-slim-preset-selector) — ⭐6 (TypeScript) OpenChamber extension to inspect and switch oh-my-opencode-slim presets without hand-editing JSONC.

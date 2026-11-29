@@ -141,6 +141,9 @@
 | [Aider-AI/aider](https://github.com/Aider-AI/aider) | 46,427 | Python | AI pair programming in your terminal | |
 | [aaif-goose/goose](https://github.com/aaif-goose/goose) | 49,755 | Rust | Open source extensible AI agent — install, execute, edit, test | ⭐ [Pick](#-agentic-dev-top-10) |
 
+| [spacefast/plugins](https://github.com/spacefast/plugins) | 10 | JavaScript | Official Spacefast plugins for AI coding assistants. | 🆕 |
+| [richknowles/RogueAgentChecker](https://github.com/richknowles/RogueAgentChecker) | 27 | PowerShell | Find the AI agents nobody told you about. | 🆕 |
+| [im-xiangda-li/ProxmoxMCP-Plus](https://github.com/im-xiangda-li/ProxmoxMCP-Plus) | 672 | Python | Use MCP and OpenAPI to safely control Proxmox VE VMs, LXCs, backups, and snapshots from LLMs and AI agents. | 🆕 |
 | [Maneek21/Deft](https://github.com/Maneek21/Deft) | 598 | TypeScript | Self-hostable AGPL workspace where humans and AI agents share chat, tasks, knowledge, approvals, and MCP context. | 🆕 |
 | [marcusquinn/aidevops](https://github.com/marcusquinn/aidevops) | 441 | Shell | Vibe-Coding is easy. DevOps is hard. OpenCode & Git token-efficient AI agent automation for your app, business, and pers | 🆕 |
 | [openwong2kim/wmux](https://github.com/openwong2kim/wmux) | 447 | TypeScript | The ADE for AI agents. Automate everything else. Do your true work. | 🆕 |
@@ -602,6 +605,7 @@
 | [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory) | 72,279 | Python | Unified efficient fine-tuning of 100+ LLMs & VLMs | ⭐ [Pick](#-aillm-top-10) |
 | [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | 28,237 | Rust | Find what LLM runs on your hardware — hundreds of models & providers | |
 
+| [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 3,137 | Assembly | Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (3 | 🆕 |
 | [modelship-ai/modelship](https://github.com/modelship-ai/modelship) | 37 | Python | Self-hosted, OpenAI-compatible inference for the agentic era: reasoning LLMs, universal tool calling, and the Responses  | 🆕 |
 | [qualcomm/GenieX](https://github.com/qualcomm/GenieX) | 8,227 | Rust | Run frontier LLMs and VLMs locally on Qualcomm devices across NPU, GPU, and CPU with a few lines of code | 🆕 |
 | [huggingface/ml-intern](https://github.com/huggingface/ml-intern) | 10,657 | Python | Open-source ML engineer that reads papers, trains models, and ships ML models | 🆕 |
@@ -705,6 +709,7 @@
 | [pocketbase/pocketbase](https://github.com/pocketbase/pocketbase) | ~44k | Go | Open source realtime backend in 1 file (SQLite) | |
 | [appwrite/appwrite](https://github.com/appwrite/appwrite) | 56,343 | TypeScript | Complete cloud infrastructure — DB, auth, storage, messaging | |
 
+| [ModernRelay/omnigraph](https://github.com/ModernRelay/omnigraph) | 3,341 | Rust | Object-storage native graph database with branching and typed ontology | 🆕 |
 | [versity/versitygw](https://github.com/versity/versitygw) | 2,911 | Go | A simple to deploy but feature rich S3 object storage server for your filesystem | 🆕 |
 | [rclone/rclone](https://github.com/rclone/rclone) | 58,702 | Go | "rsync for cloud storage" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Stora | 🆕 |
 | [prometheus/prometheus](https://github.com/prometheus/prometheus) | 65,311 | Go | The Prometheus monitoring system and time series database. | 🆕 |
@@ -862,6 +867,7 @@
 | [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) | ~95k | — | SaaS, PaaS, IaaS free tiers for devs/devops |
 | [microsoft/Web-Dev-For-Beginners](https://github.com/microsoft/Web-Dev-For-Beginners) | ~85k | JavaScript | 24-lesson web development curriculum |
 
+| [made-in-common/ni](https://github.com/made-in-common/ni) | 8,321 | TypeScript | 💡 Use the right package manager | 🆕 |
 | [TheDuffman85/crowdsec-web-ui](https://github.com/TheDuffman85/crowdsec-web-ui) | 1,100 | TypeScript | A self-hosted dashboard for CrowdSec: investigate alerts, manage decisions, monitor runtime metrics, and send notificati | 🆕 |
 | [axxalab/axxa-agent](https://github.com/axxalab/axxa-agent) | 5 | TypeScript | AI chat, Vault Q&A and an agent that edits your notes, built mobile-first. OpenAI, Claude, Gemini, OpenRouter, NVIDIA NI | 🆕 |
 | [coddingtonbear/obsidian-local-rest-api](https://github.com/coddingtonbear/obsidian-local-rest-api) | 3,098 | TypeScript | A secure REST API and Model Context Protocol (MCP) server for your vault. | 🆕 |
@@ -1328,6 +1334,7 @@
 | [OminousIndustries/PhoneDriver](https://github.com/OminousIndustries/PhoneDriver) | 1,513 | Python | Android phone control with Qwen3-VL |
 | [Acode-Foundation/Acode](https://github.com/Acode-Foundation/Acode) | 5,658 | JavaScript | Powerful text/code editor for Android |
 
+| [nerdcuba/cliscrpy](https://github.com/nerdcuba/cliscrpy) | 12 | Shell | A clean CLI on top of scrcpy to mirror and control a fleet of Android phones from Linux or macOS | 🆕 |
 | [daryan044/tessera-linux](https://github.com/daryan044/tessera-linux) | 259 | Kotlin | Run Linux desktop apps on Android as native-looking apps: Debian and Flathub, GPU acceleration, a desktop mode, PRoot or | 🆕 |
 | [ComputerUseAgent/AutoCua](https://github.com/ComputerUseAgent/AutoCua) | 1,098 | Python | Automate with computer-use agent (ComputerUse / CUA) for macOS, Windows, Linux, Browser, iOS & Android. It sees the scre | 🆕 |
 | [thtbee/nectarlink](https://github.com/thtbee/nectarlink) | 2,958 | Rust | Your Android phone and your PC, working as one. Windows and Linux. Local-first, end-to-end encrypted, no account. | 🆕 |
