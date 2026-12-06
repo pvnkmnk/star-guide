@@ -141,6 +141,9 @@
 | [Aider-AI/aider](https://github.com/Aider-AI/aider) | 46,427 | Python | AI pair programming in your terminal | |
 | [aaif-goose/goose](https://github.com/aaif-goose/goose) | 49,755 | Rust | Open source extensible AI agent — install, execute, edit, test | ⭐ [Pick](#-agentic-dev-top-10) |
 
+| [miskibin/synkopa](https://github.com/miskibin/synkopa) | 265 | Rust | open-source DAW with an FL Studio workflow. Patterns, Channel Rack, piano roll, vocal tuning, and a CLI that AI agents c | 🆕 |
+| [topoteretes/cognee](https://github.com/topoteretes/cognee) | 33,860 | Python | Cognee is the open-source AI memory platform for agents. Give your AI agents persistent long-term memory with small mode | 🆕 |
+| [yetone/magpie](https://github.com/yetone/magpie) | 46,042 | Go | Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: | 🆕 |
 | [spacefast/plugins](https://github.com/spacefast/plugins) | 10 | JavaScript | Official Spacefast plugins for AI coding assistants. | 🆕 |
 | [richknowles/RogueAgentChecker](https://github.com/richknowles/RogueAgentChecker) | 27 | PowerShell | Find the AI agents nobody told you about. | 🆕 |
 | [im-xiangda-li/ProxmoxMCP-Plus](https://github.com/im-xiangda-li/ProxmoxMCP-Plus) | 672 | Python | Use MCP and OpenAPI to safely control Proxmox VE VMs, LXCs, backups, and snapshots from LLMs and AI agents. | 🆕 |
@@ -759,6 +762,7 @@
 | [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks) | 27,767 | Go | Find secrets before you commit them | 🔧 [Secrets](#-secrets-management) |
 | [gemini-cli-extensions/security](https://github.com/gemini-cli-extensions/security) | 787 | TypeScript | Vulnerability scanning extension for Gemini CLI | |
 
+| [The-40-Thieves/reliquary-tc](https://github.com/The-40-Thieves/reliquary-tc) | 18 | TypeScript | Governed MCP server for Obsidian vaults. 186 tools behind auth (OIDC, JWT, or a bundled OAuth 2.1 server with passkeys), | 🆕 |
 | [greenpau/caddy-security](https://github.com/greenpau/caddy-security) | 2,278 | Go | 🔐 Authentication, Authorization, and Accounting (AAA) App and Plugin for Caddy v2. 💎 Implements Form-Based, Basic, Local | 🆕 |
 | [casdoor/casdoor](https://github.com/casdoor/casdoor) | 14,780 | Go | An open-source Agent-first Identity and Access Management (IAM) /LLM MCP & agent gateway and auth server with web UI sup | 🆕 |
 | [pocket-id/pocket-id](https://github.com/pocket-id/pocket-id) | 8,440 | Go | The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications wit | 🆕 |
@@ -867,6 +871,7 @@
 | [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) | ~95k | — | SaaS, PaaS, IaaS free tiers for devs/devops |
 | [microsoft/Web-Dev-For-Beginners](https://github.com/microsoft/Web-Dev-For-Beginners) | ~85k | JavaScript | 24-lesson web development curriculum |
 
+| [Aran404/SpotAPI](https://github.com/Aran404/SpotAPI) | 1,258 | Python | Typed async Spotify tools for Python, built on Spotify’s private API. Search public data without an API key, control pla | 🆕 |
 | [made-in-common/ni](https://github.com/made-in-common/ni) | 8,321 | TypeScript | 💡 Use the right package manager | 🆕 |
 | [TheDuffman85/crowdsec-web-ui](https://github.com/TheDuffman85/crowdsec-web-ui) | 1,100 | TypeScript | A self-hosted dashboard for CrowdSec: investigate alerts, manage decisions, monitor runtime metrics, and send notificati | 🆕 |
 | [axxalab/axxa-agent](https://github.com/axxalab/axxa-agent) | 5 | TypeScript | AI chat, Vault Q&A and an agent that edits your notes, built mobile-first. OpenAI, Claude, Gemini, OpenRouter, NVIDIA NI | 🆕 |
@@ -953,6 +958,7 @@
 |------|-----|------|-------------|
 | [alacritty/alacritty](https://github.com/alacritty/alacritty) | ~58k | Rust | GPU-accelerated cross-platform terminal emulator |
 
+| [yotsuda/SplashShell](https://github.com/yotsuda/SplashShell) | 28 | C# | Shared console MCP server for any shell (bash, pwsh, cmd) — AI and user work in the same terminal. Real-time command vis | 🆕 |
 | [paulfxyz/mang](https://github.com/paulfxyz/mang) | 5 | Rust | 🥷 Mang 句芒 (3.1.0) — Natural language → terminal commands. Rust CLI, AI-powered. Just type: yo | 🆕 |
 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | 52,641 | Shell | Agent skills for Obsidian. Teach your agent to use Obsidian CLI and open formats including Markdown, Bases, JSON Canvas. | 🆕 |
 | [hdosys/herdr-ext](https://github.com/hdosys/herdr-ext) | 11 | Rust | Agent multiplexer that lives in your terminal. | 🆕 |
@@ -1187,6 +1193,7 @@
 | [mui/mui-x](https://github.com/mui/mui-x) | 5,740 | TypeScript | Build complex data-rich apps with advanced React components |
 | [dembrandt/dembrandt](https://github.com/dembrandt/dembrandt) | 1,942 | TypeScript | Extract any website's design system into tokens in seconds |
 
+| [loganmaxx/wizzly](https://github.com/loganmaxx/wizzly) | 112 | - | macOS-style Dock, Dynamic Island Notch & Spotlight for Windows — built with Tauri, React, and Rust. | 🆕 |
 | [enmerasoftware/ai-design-check](https://github.com/enmerasoftware/ai-design-check) | 237 | HTML | Design rules and a zero-dependency checker for interfaces built with AI coding agents, on the web and in SwiftUI and Jet | 🆕 |
 | [wasp-lang/open-saas](https://github.com/wasp-lang/open-saas) | 16,279 | MDX | A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS),  | 🆕 |
 | [EvotecIT/HtmlTinkerX](https://github.com/EvotecIT/HtmlTinkerX) | 140 | HTML | HtmlTinkerX is a powerful async C# library for HTML, CSS, and JS processing, parsing, formatting, and optimization. It p | 🆕 |
@@ -1287,6 +1294,7 @@
 | [aannoo/hcom](https://github.com/aannoo/hcom) | 347 | Rust | Let AI agents message, watch, and spawn each other across terminals |
 | [ThioJoe/Modern-Windows-Message-Box-Generator](https://github.com/ThioJoe/Modern-Windows-Message-Box-Generator) | 305 | C# | Custom message box creation for Windows |
 
+| [whyyor/tuimessenger](https://github.com/whyyor/tuimessenger) | 188 | Go | WhatsApp, Telegram, Slack, Instagram, Messenger and Signal in one terminal app — local bridges | 🆕 |
 | [shmlkv/obsidian-prompt-assistant](https://github.com/shmlkv/obsidian-prompt-assistant) | 3 | TypeScript | AI chat assistant with customizable prompts for journaling, coaching, writing, and more using OpenRouter (ChatGPT, DeepS | 🆕 |
 | [vikasprogrammer/walkie](https://github.com/vikasprogrammer/walkie) | 243 | JavaScript | P2P communication for AI agents. No server. No setup. Just talk. | 🆕 |
 | [kellyclaudeai/openclaw-deck](https://github.com/kellyclaudeai/openclaw-deck) | 65 | TypeScript | Multi-column chat interface for OpenClaw agents | 🆕 |
@@ -1334,6 +1342,7 @@
 | [OminousIndustries/PhoneDriver](https://github.com/OminousIndustries/PhoneDriver) | 1,513 | Python | Android phone control with Qwen3-VL |
 | [Acode-Foundation/Acode](https://github.com/Acode-Foundation/Acode) | 5,658 | JavaScript | Powerful text/code editor for Android |
 
+| [timmyy123/LLM-Hub](https://github.com/timmyy123/LLM-Hub) | 681 | Swift | Local LLM, image&video&music generator, run 26b moe models on 8gb phones | 🆕 |
 | [nerdcuba/cliscrpy](https://github.com/nerdcuba/cliscrpy) | 12 | Shell | A clean CLI on top of scrcpy to mirror and control a fleet of Android phones from Linux or macOS | 🆕 |
 | [daryan044/tessera-linux](https://github.com/daryan044/tessera-linux) | 259 | Kotlin | Run Linux desktop apps on Android as native-looking apps: Debian and Flathub, GPU acceleration, a desktop mode, PRoot or | 🆕 |
 | [ComputerUseAgent/AutoCua](https://github.com/ComputerUseAgent/AutoCua) | 1,098 | Python | Automate with computer-use agent (ComputerUse / CUA) for macOS, Windows, Linux, Browser, iOS & Android. It sees the scre | 🆕 |
@@ -1396,6 +1405,7 @@
 | [tjackenpacken/taskbar-groups](https://github.com/tjackenpacken/taskbar-groups) | 2,747 | C# | Organize the Windows taskbar through groups |
 | [lukeyou05/tacky-borders](https://github.com/lukeyou05/tacky-borders) | 504 | Rust | Customizable borders for Windows 11/10 |
 
+| [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | 3,850 | C++ | Run macOS applications on your Windows desktop, with a background runtime and integrated app windows. | 🆕 |
 | [albertony/npiperelay](https://github.com/albertony/npiperelay) | 142 | Go | npiperelay allows you to access Windows named pipes from WSL | 🆕 |
 | [Arjun-Ingole/hop](https://github.com/Arjun-Ingole/hop) | 1,602 | PowerShell | Install Linux next to Windows without a USB stick | 🆕 |
 | [farag2/Sophia-Script-for-Windows](https://github.com/farag2/Sophia-Script-for-Windows) | 9,871 | PowerShell | :zap: The most advanced PowerShell module on GitHub for fine-tuning Windows 11 & Windows 10 | 🆕 |

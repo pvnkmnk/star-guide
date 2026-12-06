@@ -1,8 +1,8 @@
 # 🏷️ Categorization Suggestions
 
 > Auto-generated suggestions for where new repos might fit in STAR-GUIDE.md.
-> Generated: 2026-11-29
-> 10 repos analyzed
+> Generated: 2026-12-06
+> 13 repos analyzed
 
 ## How to use
 
@@ -17,41 +17,64 @@ the matching section of STAR-GUIDE.md and remove it from NOT-CURATED.md.
 
 | Stars | Repo | Lang | Description | Also consider |
 |------:|------|------|-------------|---------------|
-| 13,495 | [run-llama/liteparse](https://github.com/run-llama/liteparse) | Rust | A fast, helpful, and open-source document parser | 🌐 Web & Frontend (1), 📄 Docs & Blog (1) |
-| 10,141 | [elie222/rakazo](https://github.com/elie222/rakazo) | TypeScript | Open-source Grok Bot alternative. Choose your own model and sandbox. | 🤖 Agentic Dev Tools (1), 🧠 AI / LLM Tools (1) |
-| 2,295 | [HKUDS/TokenWise](https://github.com/HKUDS/TokenWise) | TypeScript | TokenWise: Self-Evolving Context with Up to 50% Token Savings | 🤖 Agentic Dev Tools (1) |
-| 6 | [TauNeutrino/openchamber-omo-slim-preset-selector](https://github.com/TauNeutrino/openchamber-omo-slim-preset-selector) | TypeScript | OpenChamber extension to inspect and switch oh-my-opencode-slim presets without hand-editing JSONC. | 🤖 Agentic Dev Tools (1) |
+| 1,907 | [openai/mcpfs](https://github.com/openai/mcpfs) | Rust | MCP Filesystem Tools | 🤖 Agentic Dev Tools (1), 🗄️ Databases & Storage (1) |
+| 1,371 | [zephium-browser/Zephium](https://github.com/zephium-browser/Zephium) | Rust | A fast, fully-featured browser and work environment reimagined for you and your agents | 🤖 Agentic Dev Tools (1) |
+| 166 | [lucasapolinarioo/instafast-plus](https://github.com/lucasapolinarioo/instafast-plus) | Rust |  | — |
 
 ## ⌨️ Terminal, CLI & Shell
 
 | Stars | Repo | Lang | Description | Also consider |
 |------:|------|------|-------------|---------------|
-| 3,307 | [aandrew-me/tgpt](https://github.com/aandrew-me/tgpt) | Go | AI in your terminal for free | 🧠 AI / LLM Tools (2), 🤖 Agentic Dev Tools (1) |
-| 944 | [geo-fer/deja](https://github.com/geo-fer/deja) | Go | Predictive inline suggestions for zsh | — |
-
-## 🧠 AI / LLM Tools
-
-| Stars | Repo | Lang | Description | Also consider |
-|------:|------|------|-------------|---------------|
-| 26,744 | [mozilla-ai/llamafile](https://github.com/mozilla-ai/llamafile) | C++ | Distribute and run LLMs with a single file. | 🤖 Agentic Dev Tools (2), 📡 Homelab Infrastructure (1) |
-
-## ⌨️ Terminal, CLI & Shell
-
-| Stars | Repo | Lang | Description | Also consider |
-|------:|------|------|-------------|---------------|
-| 21,165 | [rothgar/awesome-tuis](https://github.com/rothgar/awesome-tuis) | - | List of projects that provide terminal user interfaces | 🌐 Web & Frontend (3), 📡 Homelab Infrastructure (1) |
+| 4,400 | [sshnet/SSH.NET](https://github.com/sshnet/SSH.NET) | C# | SSH.NET is a Secure Shell (SSH) library for .NET, optimized for parallelism. | 🎵 Self-Hosted Media (1), 💻 Dev Tools & Languages (1) |
+| 35 | [Arunjay4213/mosh-rs](https://github.com/Arunjay4213/mosh-rs) | Rust | mosh, the mobile shell, rewritten in Rust. Works with existing mosh-server 1.4 and adds a native Win | 💻 Dev Tools & Languages (4), 📱 Mobile (4) |
 
 ## 📡 Homelab Infrastructure
 
 | Stars | Repo | Lang | Description | Also consider |
 |------:|------|------|-------------|---------------|
-| 218 | [dophq/dopbase](https://github.com/dophq/dopbase) | Rust | DevOps secrets base: lightweight, self-hosted secrets manager in a single file | 💻 Dev Tools & Languages (4), 🔒 Security & Authentication (1) |
+| 13,699 | [sshuttle/sshuttle](https://github.com/sshuttle/sshuttle) | Python | Transparent proxy server that works as a poor man's VPN.  Forwards over ssh.  Doesn't require admin. | 💻 Dev Tools & Languages (4), 🌐 Web & Frontend (3) |
 
-## 🎵 Self-Hosted Media
+## ❓ Uncertain
 
 | Stars | Repo | Lang | Description | Also consider |
 |------:|------|------|-------------|---------------|
-| 67 | [JurgenR/aioslsk](https://github.com/JurgenR/aioslsk) | Python | SoulSeek client library using Python asyncio | 💻 Dev Tools & Languages (5), ⚡ Automation & Workflows (1) |
+| 4,168 | [openssh/openssh-portable](https://github.com/openssh/openssh-portable) | C | Portable OpenSSH | — |
+
+## ⌨️ Terminal, CLI & Shell
+
+| Stars | Repo | Lang | Description | Also consider |
+|------:|------|------|-------------|---------------|
+| 3,968 | [MisterTea/EternalTerminal](https://github.com/MisterTea/EternalTerminal) | C++ | Re-Connectable secure remote shell | — |
+
+## ⌨️ Terminal, CLI & Shell
+
+| Stars | Repo | Lang | Description | Also consider |
+|------:|------|------|-------------|---------------|
+| 2,509 | [mkj/dropbear](https://github.com/mkj/dropbear) | C | Dropbear SSH | 📝 Knowledge Management & PKM (1) |
+
+## ⚡ Automation & Workflows
+
+| Stars | Repo | Lang | Description | Also consider |
+|------:|------|------|-------------|---------------|
+| 1,166 | [OpenTodoApp/OpenTodo](https://github.com/OpenTodoApp/OpenTodo) | TypeScript | Your tasks, your server. An open-source, local-first task manager you can host yourself. Everything  | 💻 Dev Tools & Languages (4), 📱 Mobile (4) |
+
+## 📡 Homelab Infrastructure
+
+| Stars | Repo | Lang | Description | Also consider |
+|------:|------|------|-------------|---------------|
+| 64 | [melodee-project/melodee-net](https://github.com/melodee-project/melodee-net) | C# | Industrial grade self-hosted streaming music server. | 🎵 Self-Hosted Media (5), ⌨️ Terminal, CLI & Shell (1) |
+
+## 💻 Dev Tools & Languages
+
+| Stars | Repo | Lang | Description | Also consider |
+|------:|------|------|-------------|---------------|
+| 28 | [kiyoka/sekka](https://github.com/kiyoka/sekka) | JavaScript | Yet another Japanese Input Method inspired by SKK. | — |
+
+## ⚡ Automation & Workflows
+
+| Stars | Repo | Lang | Description | Also consider |
+|------:|------|------|-------------|---------------|
+| 2 | [everhush/nixship](https://github.com/everhush/nixship) | TypeScript | Self-hosted deployment control plane for trusted Nix flake apps, with GitHub and Harbur sources, Clo | 📱 Mobile (9), 📡 Homelab Infrastructure (6) |
 
 ---
-*Generated by `scripts/update_stars.py` · 2026-11-29*
+*Generated by `scripts/update_stars.py` · 2026-12-06*

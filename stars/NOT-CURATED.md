@@ -393,3 +393,19 @@
 - [dophq/dopbase](https://github.com/dophq/dopbase) — ⭐218 (Rust) DevOps secrets base: lightweight, self-hosted secrets manager in a single file
 - [JurgenR/aioslsk](https://github.com/JurgenR/aioslsk) — ⭐67 (Python) SoulSeek client library using Python asyncio
 - [TauNeutrino/openchamber-omo-slim-preset-selector](https://github.com/TauNeutrino/openchamber-omo-slim-preset-selector) — ⭐6 (TypeScript) OpenChamber extension to inspect and switch oh-my-opencode-slim presets without hand-editing JSONC.
+
+## 🆕 New Stars — 2026-12-06 05:45 UTC
+
+- [sshuttle/sshuttle](https://github.com/sshuttle/sshuttle) — ⭐13,699 (Python) Transparent proxy server that works as a poor man's VPN.  Forwards over ssh.  Doesn't require admin.  Works with Linux a
+- [sshnet/SSH.NET](https://github.com/sshnet/SSH.NET) — ⭐4,400 (C#) SSH.NET is a Secure Shell (SSH) library for .NET, optimized for parallelism.
+- [openssh/openssh-portable](https://github.com/openssh/openssh-portable) — ⭐4,168 (C) Portable OpenSSH
+- [MisterTea/EternalTerminal](https://github.com/MisterTea/EternalTerminal) — ⭐3,968 (C++) Re-Connectable secure remote shell
+- [mkj/dropbear](https://github.com/mkj/dropbear) — ⭐2,509 (C) Dropbear SSH
+- [openai/mcpfs](https://github.com/openai/mcpfs) — ⭐1,907 (Rust) MCP Filesystem Tools
+- [zephium-browser/Zephium](https://github.com/zephium-browser/Zephium) — ⭐1,371 (Rust) A fast, fully-featured browser and work environment reimagined for you and your agents
+- [OpenTodoApp/OpenTodo](https://github.com/OpenTodoApp/OpenTodo) — ⭐1,166 (TypeScript) Your tasks, your server. An open-source, local-first task manager you can host yourself. Everything you expect from a co
+- [lucasapolinarioo/instafast-plus](https://github.com/lucasapolinarioo/instafast-plus) — ⭐166 (Rust) 
+- [melodee-project/melodee-net](https://github.com/melodee-project/melodee-net) — ⭐64 (C#) Industrial grade self-hosted streaming music server.
+- [Arunjay4213/mosh-rs](https://github.com/Arunjay4213/mosh-rs) — ⭐35 (Rust) mosh, the mobile shell, rewritten in Rust. Works with existing mosh-server 1.4 and adds a native Windows client and scro
+- [kiyoka/sekka](https://github.com/kiyoka/sekka) — ⭐28 (JavaScript) Yet another Japanese Input Method inspired by SKK.
+- [everhush/nixship](https://github.com/everhush/nixship) — ⭐2 (TypeScript) Self-hosted deployment control plane for trusted Nix flake apps, with GitHub and Harbur sources, Cloudflare routing, zer
