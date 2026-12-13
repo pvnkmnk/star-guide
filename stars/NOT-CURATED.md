@@ -409,3 +409,7 @@
 - [Arunjay4213/mosh-rs](https://github.com/Arunjay4213/mosh-rs) — ⭐35 (Rust) mosh, the mobile shell, rewritten in Rust. Works with existing mosh-server 1.4 and adds a native Windows client and scro
 - [kiyoka/sekka](https://github.com/kiyoka/sekka) — ⭐28 (JavaScript) Yet another Japanese Input Method inspired by SKK.
 - [everhush/nixship](https://github.com/everhush/nixship) — ⭐2 (TypeScript) Self-hosted deployment control plane for trusted Nix flake apps, with GitHub and Harbur sources, Cloudflare routing, zer
+
+## 🆕 New Stars — 2026-12-13 11:37 UTC
+
+- [innermost47/obsidian-neural](https://github.com/innermost47/obsidian-neural) — ⭐278 (C++) AI music generation for live performance - Standalone (Ableton Link) + VST3/AU. 8 tracks, 9 AI models. It occasionally h

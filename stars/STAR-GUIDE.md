@@ -141,6 +141,9 @@
 | [Aider-AI/aider](https://github.com/Aider-AI/aider) | 46,427 | Python | AI pair programming in your terminal | |
 | [aaif-goose/goose](https://github.com/aaif-goose/goose) | 49,755 | Rust | Open source extensible AI agent — install, execute, edit, test | ⭐ [Pick](#-agentic-dev-top-10) |
 
+| [caliber-labs/ai-setup](https://github.com/caliber-labs/ai-setup) | 1,326 | TypeScript | Continuously sync your AI setups with one command. Codebase tailor suited agent skills, MCPs and config files for Claude | 🆕 |
+| [anymorph-ai/morph-code](https://github.com/anymorph-ai/morph-code) | 4,061 | Swift | Native macOS SwiftUI + pure-Go coding agent studio with built-in Live Web Preview, Git worktrees, PTY terminal, and Anti | 🆕 |
+| [VoltAgent/claude-code-skills](https://github.com/VoltAgent/claude-code-skills) | 38,050 | - | Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible wit | 🆕 |
 | [miskibin/synkopa](https://github.com/miskibin/synkopa) | 265 | Rust | open-source DAW with an FL Studio workflow. Patterns, Channel Rack, piano roll, vocal tuning, and a CLI that AI agents c | 🆕 |
 | [topoteretes/cognee](https://github.com/topoteretes/cognee) | 33,860 | Python | Cognee is the open-source AI memory platform for agents. Give your AI agents persistent long-term memory with small mode | 🆕 |
 | [yetone/magpie](https://github.com/yetone/magpie) | 46,042 | Go | Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: | 🆕 |
