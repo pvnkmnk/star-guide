@@ -376,6 +376,7 @@
 | [clangen/musikcube](https://github.com/clangen/musikcube) | 4,784 | C++ | Cross-platform terminal-based music player & server | ⭐ [Pick](#-media-top-10) |
 | [dweymouth/supersonic](https://github.com/dweymouth/supersonic) | 2,210 | Go | Lightweight cross-platform desktop client for music servers | |
 
+| [nukeop/nuclear](https://github.com/nukeop/nuclear) | 19,194 | TypeScript | Streaming music player that finds free music for you | 🆕 |
 | [lokal-music/desktop](https://github.com/lokal-music/desktop) | 180 | JavaScript | Local-first music player built w/ Electron and React. Designed for people with large local music libraries who'd like a  | 🆕 |
 | [xlollx/Trackhop](https://github.com/xlollx/Trackhop) | 194 | Kotlin | Free, open-source playlist sync for Android, Windows, macOS, Linux and Docker. Keeps playlists identical across Spotify, | 🆕 |
 | [lokal-music/lokal](https://github.com/lokal-music/lokal) | 167 | JavaScript | Local-first music player built w/ Electron and React. Designed for people with large local music libraries who'd like a  | 🆕 |
@@ -961,6 +962,8 @@
 |------|-----|------|-------------|
 | [alacritty/alacritty](https://github.com/alacritty/alacritty) | ~58k | Rust | GPU-accelerated cross-platform terminal emulator |
 
+| [sudo-tee/hollow](https://github.com/sudo-tee/hollow) | 42 | Zig | Hollow is a terminal emulator built in Zig with a LuaJIT scripting layer and `libghostty-vt` for VT parsing and renderin | 🆕 |
+| [shiweis/ghostwin](https://github.com/shiweis/ghostwin) | 105 | Zig | 👻 GhostWin: an unofficial Ghostty for Windows port. A fast, native, GPU-accelerated terminal emulator for Windows 10/11  | 🆕 |
 | [yotsuda/SplashShell](https://github.com/yotsuda/SplashShell) | 28 | C# | Shared console MCP server for any shell (bash, pwsh, cmd) — AI and user work in the same terminal. Real-time command vis | 🆕 |
 | [paulfxyz/mang](https://github.com/paulfxyz/mang) | 5 | Rust | 🥷 Mang 句芒 (3.1.0) — Natural language → terminal commands. Rust CLI, AI-powered. Just type: yo | 🆕 |
 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | 52,641 | Shell | Agent skills for Obsidian. Teach your agent to use Obsidian CLI and open formats including Markdown, Bases, JSON Canvas. | 🆕 |
@@ -1345,6 +1348,7 @@
 | [OminousIndustries/PhoneDriver](https://github.com/OminousIndustries/PhoneDriver) | 1,513 | Python | Android phone control with Qwen3-VL |
 | [Acode-Foundation/Acode](https://github.com/Acode-Foundation/Acode) | 5,658 | JavaScript | Powerful text/code editor for Android |
 
+| [komi-store/komi-store](https://github.com/komi-store/komi-store) | 25,639 | Kotlin | 🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install a | 🆕 |
 | [timmyy123/LLM-Hub](https://github.com/timmyy123/LLM-Hub) | 681 | Swift | Local LLM, image&video&music generator, run 26b moe models on 8gb phones | 🆕 |
 | [nerdcuba/cliscrpy](https://github.com/nerdcuba/cliscrpy) | 12 | Shell | A clean CLI on top of scrcpy to mirror and control a fleet of Android phones from Linux or macOS | 🆕 |
 | [daryan044/tessera-linux](https://github.com/daryan044/tessera-linux) | 259 | Kotlin | Run Linux desktop apps on Android as native-looking apps: Debian and Flathub, GPU acceleration, a desktop mode, PRoot or | 🆕 |

@@ -413,3 +413,10 @@
 ## 🆕 New Stars — 2026-12-13 11:37 UTC
 
 - [innermost47/obsidian-neural](https://github.com/innermost47/obsidian-neural) — ⭐278 (C++) AI music generation for live performance - Standalone (Ableton Link) + VST3/AU. 8 tracks, 9 AI models. It occasionally h
+
+## 🆕 New Stars — 2026-12-20 03:37 UTC
+
+- [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) — ⭐33,830 (Rust) Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap any
+- [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) — ⭐32,894 (TypeScript) Open-source Grok Bot alternative with a virtual machine that bots can use
+- [revng/revng](https://github.com/revng/revng) — ⭐1,838 (C++) revng: the core repository of the rev.ng project
+- [dharmatech/kremvax](https://github.com/dharmatech/kremvax) — ⭐5 (Rust) 
